@@ -238,7 +238,6 @@
     </div>
     <nav class="main">
       <a href="#services">الخدمات</a>
-      <a href="#workshop">الورشة</a>
       <a href="#about">عن الطبيب</a>
       <a href="#hours">أوقات العمل</a>
       <a href="#location">الموقع</a>
@@ -295,32 +294,12 @@
     </div>
   </section>
 
-  <section id="workshop">
-    <div class="wrap">
-      <div class="sec-head rv">
-        <span class="num">02</span>
-        <h2>ورشة داخل العيادة</h2>
-      </div>
-      <div class="two">
-        <div class="col rv">
-          <p id="workshopBody1">التركيبات والتلبيسات تُصنع في ورشة الطبيب نفسه، ولا تُرسل إلى مختبر خارجي.</p>
-          <p id="workshopBody2">هذا يعني زيارات أقل وانتظاراً أقصر بين أخذ المقاس وتركيب العمل، وضبطاً أدق للشكل واللون والإطباق، لأن التعديل يتم في نفس المكان وبين يدي من يتابع الحالة.</p>
-        </div>
-        <dl class="facts rv">
-          <div><dt>التصنيع</dt><dd>داخل العيادة</dd></div>
-          <div><dt>زيارات أقل</dt><dd>مقارنة بالمختبر الخارجي</dd></div>
-          <div><dt>التعديل</dt><dd>في نفس المكان</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
   <section id="about">
     <div class="wrap">
       <div class="two">
         <div class="col rv">
           <div class="sec-head" style="margin-bottom:20px">
-            <span class="num">03</span>
+            <span class="num">02</span>
             <h2>عن الطبيب</h2>
           </div>
           <p id="aboutBody">طبيب أسنان في بني ملال، يستقبل المرضى في عيادة بطريق المطار. العمل يبدأ بالفحص والتشخيص، ثم خطة علاج واضحة: ما هو ضروري الآن، وما يمكن تأجيله، والثمن قبل كل خطوة.</p>
@@ -339,7 +318,7 @@
   <section id="hours">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="num">04</span>
+        <span class="num">03</span>
         <h2>أوقات العمل</h2>
         <p>الحجز المسبق أفضل لضمان موعد في الوقت المناسب.</p>
       </div>
@@ -362,7 +341,7 @@
       <div class="duo">
         <div class="block rv">
           <div class="sec-head" style="margin-bottom:20px">
-            <span class="num">05</span>
+            <span class="num">04</span>
             <h2>الموقع</h2>
           </div>
           <div class="contact-line">
@@ -395,7 +374,7 @@
   <section id="form">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="num">06</span>
+        <span class="num">05</span>
         <h2>حجز موعد</h2>
         <p>عمّر البيانات، وتُرسل مباشرة إلى واتساب العيادة مع كل التفاصيل.</p>
       </div>
@@ -518,11 +497,7 @@ const CLINIC = {
     { name:"تيجان (تلبيسة)",     price:"1800 – 3500 د.م", desc:"تلبيسة زيركون أو سيراميك لتقوية السن واسترجاع شكله الطبيعي." },
     { name:"تقويم الأسنان",      price:"15000 – 35000 د.م", desc:"تقويم ثابت أو متحرك، بخطة علاج كاملة ومتابعة شهرية." }
   ],
-  priceNote: "الأسعار أعلاه تقديرية للعرض، وتُعدّل حسب الحالة.",
-  workshop: [
-    "التركيبات والتلبيسات تُصنع في ورشة الطبيب نفسه، ولا تُرسل إلى مختبر خارجي.",
-    "هذا يعني زيارات أقل وانتظاراً أقصر بين أخذ المقاس وتركيب العمل، وضبطاً أدق للشكل واللون والإطباق، لأن التعديل يتم في نفس المكان وبين يدي من يتابع الحالة."
-  ]
+  priceNote: "الأسعار أعلاه تقديرية للعرض، وتُعدّل حسب الحالة."
 };
 
 /* =========================================================
@@ -559,8 +534,6 @@ function fillStatic(){
   $("howToGet").textContent = CLINIC.howToGet;
   $("aboutBody").textContent = CLINIC.about;
   $("priceNote").textContent = CLINIC.priceNote;
-  $("workshopBody1").textContent = CLINIC.workshop[0];
-  $("workshopBody2").textContent = CLINIC.workshop[1];
   $("footName").textContent = CLINIC.name;
   $("footAddr").textContent = CLINIC.address;
   $("creditName").textContent = CLINIC.shortName;
