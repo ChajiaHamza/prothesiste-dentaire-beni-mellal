@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيادة النور لطب الأسنان</title>
+<meta name="description" content="عيادة النور لطب الأسنان — فحص، تنظيف، تقويم، زرع الأسنان. احجز موعدك عبر واتساب.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230066ff'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'%3E%D8%B9%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue-electric:#0099ff;
+    --blue-cyan:#00d2ff;
+    --blue-royal:#0051ff;
+    --brand-gradient:linear-gradient(135deg,#00c6ff 0%,#0066ff 55%,#0033cc 100%);
+    --whatsapp:#25d366;
+    --bg:#c8d7f0;
+    --card:#dbe5f7;
+    --text:#0b132b;
+    --muted:#485773;
+    --border:#a9bee3;
+    --input-bg:#cedcf3;
+    --shadow:0 6px 20px rgba(0,81,255,0.08);
+    --radius:16px;
+  }
+  body.dark-mode{
+    --bg:#050b18;
+    --card:#0c162d;
+    --text:#f3f7ff;
+    --muted:#93a8cf;
+    --border:#1a2d57;
+    --input-bg:#091226;
+    --shadow:0 8px 25px rgba(0,153,255,0.12);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Cairo',system-ui,sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    min-height:100vh;
+    padding-bottom:78px;
+    transition:background-color .25s,color .25s;
+    overflow-wrap:break-word;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+
+  /* ---------- demo notice ---------- */
+  .demo-bar{
+    background:#0b132b;color:#9ec7ff;font-size:11.5px;font-weight:700;
+    text-align:center;padding:6px 10px;line-height:1.5;
+    border-bottom:1px solid rgba(0,210,255,.25);
+  }
+  body.dark-mode .demo-bar{background:#02060f}
+
+  /* ---------- header ---------- */
+  .header{
+    position:sticky;top:0;z-index:50;
+    background:linear-gradient(180deg,#050b18 0%,#0a1530 100%);
+    border-bottom:2px solid rgba(0,198,255,.35);
+    box-shadow:0 4px 20px rgba(0,153,255,.18);
+    padding:10px 12px;color:#fff;
+  }
+  .header-inner{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+  .brand{display:flex;align-items:center;gap:9px;min-width:0}
+  .brand-logo{
+    width:44px;height:44px;border-radius:12px;background:#fff;padding:3px;
+    border:2px solid var(--blue-cyan);box-shadow:0 0 14px rgba(0,210,255,.45);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:20px;
+  }
+  .brand-text{min-width:0}
+  .brand-text h1{
+    font-size:15px;font-weight:900;line-height:1.3;
+    background:linear-gradient(90deg,#fff 0%,#66dcff 100%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+  .brand-text p{font-size:10px;color:#93c5fd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .header-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+  .phone-pill{
+    display:none;align-items:center;gap:6px;background:rgba(0,153,255,.15);
+    border:1px solid rgba(0,210,255,.45);color:#fff;padding:6px 12px;border-radius:999px;
+    font-size:13px;font-weight:700;text-decoration:none;direction:ltr;
+  }
+  .icon-btn{
+    width:36px;height:36px;border-radius:50%;border:1px solid rgba(0,210,255,.35);
+    background:rgba(255,255,255,.08);color:#fff;display:flex;align-items:center;
+    justify-content:center;cursor:pointer;font-size:15px;
+  }
+  .wa-btn{
+    display:inline-flex;align-items:center;gap:6px;background:var(--whatsapp);color:#fff;
+    border:none;padding:8px 14px;border-radius:999px;font-family:inherit;font-size:13px;
+    font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 2px 10px rgba(37,211,102,.35);
+    white-space:nowrap;
+  }
+  @media(min-width:560px){.phone-pill{display:flex}}
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:radial-gradient(circle at top center,#0e2452 0%,#050b18 85%);
+    color:#fff;padding:26px 16px 30px;text-align:center;
+    border-bottom:1px solid rgba(0,198,255,.25);
+  }
+  .hero-inner{max-width:760px;margin:0 auto}
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:6px;background:rgba(0,210,255,.14);
+    border:1px solid rgba(0,210,255,.55);color:#bae6fd;padding:5px 13px;
+    border-radius:999px;font-size:11.5px;font-weight:800;margin-bottom:14px;
+  }
+  .hero h2{font-size:clamp(21px,6vw,26px);font-weight:900;line-height:1.35;margin-bottom:6px}
+  .hero h2 span{
+    background:linear-gradient(90deg,#66dcff 0%,#0099ff 100%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .hero .specialty{font-size:14px;font-weight:700;color:var(--blue-cyan);margin-bottom:10px}
+  .hero .lead{font-size:13.5px;color:#bae6fd;line-height:1.9;font-weight:600;margin-bottom:20px}
+  .hero-cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    padding:11px 22px;border-radius:999px;font-family:inherit;font-size:14px;
+    font-weight:800;text-decoration:none;border:none;cursor:pointer;
+    transition:transform .15s,box-shadow .15s;
+  }
+  .btn:active{transform:scale(.97)}
+  .btn-primary{background:var(--brand-gradient);color:#fff;box-shadow:0 6px 18px rgba(0,102,255,.35)}
+  .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(0,210,255,.45)}
+  .hero-facts{
+    display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:20px;
+    font-size:11.5px;color:#93c5fd;font-weight:700;
+  }
+  .hero-facts span{
+    background:rgba(255,255,255,.06);border:1px solid rgba(0,210,255,.25);
+    padding:5px 11px;border-radius:999px;
+  }
+
+  /* ---------- layout ---------- */
+  .container{max-width:1000px;margin:0 auto;padding:18px 14px}
+  section{margin-bottom:30px}
+  .section-head{margin-bottom:14px}
+  .section-head h3{font-size:19px;font-weight:900;display:flex;align-items:center;gap:8px}
+  .section-head h3::before{
+    content:"";width:5px;height:20px;border-radius:999px;background:var(--brand-gradient);flex-shrink:0;
+  }
+  .section-head p{font-size:12.5px;color:var(--muted);font-weight:600;margin-top:5px;line-height:1.8}
+
+  .card{
+    background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:14px;
+  }
+
+  /* ---------- services ---------- */
+  .services-grid{display:grid;grid-template-columns:1fr;gap:11px}
+  @media(min-width:620px){.services-grid{grid-template-columns:1fr 1fr}}
+  .service{
+    display:flex;gap:11px;align-items:flex-start;
+    background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:13px;
+  }
+  .service-icon{
+    width:42px;height:42px;border-radius:12px;flex-shrink:0;
+    background:var(--brand-gradient);color:#fff;display:flex;align-items:center;
+    justify-content:center;font-size:19px;box-shadow:0 4px 12px rgba(0,102,255,.28);
+  }
+  .service-body{min-width:0;flex:1}
+  .service-body h4{font-size:14.5px;font-weight:800;margin-bottom:3px}
+  .service-body p{font-size:12px;color:var(--muted);line-height:1.75;font-weight:600}
+  .service-foot{
+    display:flex;align-items:center;justify-content:space-between;gap:8px;
+    margin-top:9px;flex-wrap:wrap;
+  }
+  .price{
+    font-size:12px;font-weight:800;color:var(--blue-royal);
+    background:rgba(0,153,255,.12);border:1px solid rgba(0,153,255,.3);
+    padding:4px 10px;border-radius:999px;white-space:nowrap;
+  }
+  body.dark-mode .price{color:#66dcff}
+  .service-pick{
+    font-family:inherit;font-size:11.5px;font-weight:800;color:var(--blue-royal);
+    background:transparent;border:none;cursor:pointer;text-decoration:underline;
+    text-underline-offset:3px;padding:2px;
+  }
+  body.dark-mode .service-pick{color:#66dcff}
+
+  /* ---------- about ---------- */
+  .about{display:grid;gap:14px}
+  .about-text p{font-size:13px;line-height:2;color:var(--muted);font-weight:600}
+  .about-text p + p{margin-top:8px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+  .stat{
+    background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:10px 6px;text-align:center;box-shadow:var(--shadow);
+  }
+  .stat b{display:block;font-size:17px;font-weight:900;color:var(--blue-royal)}
+  body.dark-mode .stat b{color:#66dcff}
+  .stat span{font-size:10.5px;color:var(--muted);font-weight:700}
+  .creds{list-style:none;margin-top:12px;display:grid;gap:7px}
+  .creds li{
+    font-size:12.5px;font-weight:700;color:var(--text);display:flex;gap:8px;align-items:flex-start;
+    line-height:1.7;
+  }
+  .creds li::before{content:"✓";color:var(--whatsapp);font-weight:900;flex-shrink:0}
+
+  /* ---------- hours ---------- */
+  .hours-list{display:grid;gap:1px;background:var(--border);border-radius:var(--radius);overflow:hidden;border:1px solid var(--border)}
+  .hours-row{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    background:var(--card);padding:11px 14px;font-size:12.5px;font-weight:700;
+  }
+  .hours-row.today{background:linear-gradient(90deg,rgba(0,153,255,.16),transparent)}
+  .hours-row .day{display:flex;align-items:center;gap:7px}
+  .hours-row .today-tag{
+    font-size:9.5px;background:var(--brand-gradient);color:#fff;padding:2px 7px;
+    border-radius:999px;font-weight:800;
+  }
+  .hours-row .time{color:var(--muted);font-weight:800;direction:ltr}
+  .hours-row.closed .time{color:#c2410c}
+
+  /* ---------- location ---------- */
+  .loc-grid{display:grid;gap:12px}
+  .loc-line{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.9;font-weight:600;color:var(--muted)}
+  .loc-line b{color:var(--text);font-weight:800}
+  .loc-line .ico{font-size:16px;flex-shrink:0;line-height:1.4}
+  .map-box{
+    border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);
+    background:
+      radial-gradient(circle at 30% 30%,rgba(0,198,255,.25),transparent 60%),
+      repeating-linear-gradient(45deg,rgba(0,81,255,.10) 0 12px,transparent 12px 24px),
+      var(--input-bg);
+    min-height:130px;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;gap:9px;padding:18px;text-align:center;
+  }
+  .map-box .pin{font-size:26px}
+  .map-box p{font-size:11.5px;color:var(--muted);font-weight:700;line-height:1.7}
+
+  /* ---------- form ---------- */
+  .form-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px}
+  .field{margin-bottom:11px}
+  .field label{display:block;font-size:12px;font-weight:800;margin-bottom:5px}
+  .field label .req{color:#dc2626}
+  .field input,.field select{
+    width:100%;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--text);
+    background:var(--input-bg);border:1.5px solid var(--border);border-radius:12px;
+    padding:11px 12px;outline:none;transition:border-color .15s,box-shadow .15s;
+    -webkit-appearance:none;appearance:none;
+  }
+  .field select{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23485773' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:left 12px center;padding-left:34px;
+  }
+  .field input:focus,.field select:focus{border-color:var(--blue-electric);box-shadow:0 0 0 3px rgba(0,153,255,.18)}
+  .field input::placeholder{color:var(--muted);opacity:.65;font-weight:600}
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:400px){.two-col{grid-template-columns:1fr}}
+  .form-note{
+    font-size:11px;color:var(--muted);font-weight:700;line-height:1.8;
+    background:rgba(0,153,255,.09);border:1px dashed rgba(0,153,255,.35);
+    border-radius:12px;padding:9px 11px;margin-bottom:12px;
+  }
+  .form-error{
+    display:none;font-size:11.5px;font-weight:800;color:#b91c1c;
+    background:rgba(220,38,38,.1);border:1px solid rgba(220,38,38,.35);
+    border-radius:10px;padding:8px 11px;margin-bottom:10px;
+  }
+  .form-error.show{display:block}
+  .btn-submit{width:100%;background:var(--whatsapp);color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.35);font-size:14.5px;padding:13px}
+  .form-foot{font-size:10.5px;color:var(--muted);text-align:center;margin-top:9px;font-weight:700}
+
+  /* ---------- footer ---------- */
+  .footer{
+    background:linear-gradient(180deg,#0a1530 0%,#050b18 100%);color:#93c5fd;
+    padding:24px 16px 20px;text-align:center;border-top:2px solid rgba(0,198,255,.35);
+  }
+  .footer-inner{max-width:1000px;margin:0 auto}
+  .footer h5{
+    font-size:14px;font-weight:900;color:#fff;margin-bottom:10px;
+  }
+  .footer-links{display:flex;flex-direction:column;gap:7px;font-size:12px;font-weight:700;margin-bottom:14px}
+  .footer-links a{text-decoration:none;display:inline-flex;align-items:center;gap:6px;justify-content:center;word-break:break-word}
+  .footer-brand{
+    font-size:11.5px;font-weight:700;color:#6b8cc0;border-top:1px solid rgba(0,198,255,.18);
+    padding-top:12px;
+  }
+  .footer-brand a{color:#66dcff;font-weight:900;text-decoration:none}
+
+  /* ---------- mobile action bar ---------- */
+  .action-bar{
+    position:fixed;bottom:0;right:0;left:0;z-index:60;
+    background:linear-gradient(180deg,#0a1530 0%,#050b18 100%);
+    border-top:2px solid rgba(0,198,255,.35);
+    box-shadow:0 -4px 20px rgba(0,153,255,.18);
+    padding:9px 12px;display:flex;gap:9px;
+  }
+  .action-bar .btn{flex:1;padding:11px 10px;font-size:13.5px}
+  @media(min-width:900px){.action-bar{display:none}body{padding-bottom:0}}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar" id="demoBar">
+  نموذج تجريبي للعرض — الاسم والرقم والعنوان أمثلة فقط، تُستبدل ببيانات العيادة.
+</div>
+
+<header class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-logo">🦷</div>
+      <div class="brand-text">
+        <h1 id="brandName">عيادة النور لطب الأسنان</h1>
+        <p id="brandSub">طب وتقويم الأسنان — الدار البيضاء</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <a class="phone-pill" id="headerPhone" href="tel:0600000000">📞 <span id="headerPhoneText">06 00 00 00 00</span></a>
+      <button class="icon-btn" id="themeBtn" type="button" title="الوضع الليلي" aria-label="الوضع الليلي">🌙</button>
+      <a class="wa-btn" id="headerWa" href="#" target="_blank" rel="noopener noreferrer">واتساب</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">📍 <span id="heroArea">حي النموذج — الدار البيضاء</span></div>
+    <h2><span id="heroDoctor">د. نور الحسني</span></h2>
+    <div class="specialty" id="heroSpecialty">طبيب أسنان عام — تقويم وزرع الأسنان</div>
+    <p class="lead" id="heroLead">عيادة حديثة تعتني بابتسامتك في جو مريح، مع مواعيد مرنة وأسعار واضحة قبل بدء العلاج.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#booking">📅 احجز موعدك</a>
+      <a class="btn btn-ghost" id="heroWa" href="#" target="_blank" rel="noopener noreferrer">💬 استفسر على واتساب</a>
+    </div>
+    <div class="hero-facts">
+      <span>⏱️ <span id="factExperience">+12</span> سنة خبرة</span>
+      <span>🕒 <span id="factToday">مفتوح اليوم</span></span>
+      <span>✅ أول فحص استشاري متاح</span>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+
+  <section id="services" class="reveal">
+    <div class="section-head">
+      <h3>الخدمات</h3>
+      <p>أسعار تقريبية للعرض — كل حالة تُقيَّم في الفحص الأول قبل تحديد الثمن النهائي.</p>
+    </div>
+    <div class="services-grid" id="servicesGrid"></div>
+  </section>
+
+  <section id="about" class="reveal">
+    <div class="section-head">
+      <h3>عن الطبيب</h3>
+    </div>
+    <div class="about">
+      <div class="about-text card">
+        <p><b id="aboutName">د. نور الحسني</b> — <span id="aboutRole">طبيب أسنان عام، متخصص في تقويم وزرع الأسنان</span>.</p>
+        <p id="aboutBody">درس الطب العام للأسنان وتابع تكويناً مستمراً في التقويم والزرع. يشتغل مع فريق صغير داخل العيادة، ويشرح لكل مريض مراحل العلاج والثمن قبل ما يبدا، بلا مفاجآت.</p>
+        <ul class="creds">
+          <li>دبلوم دكتور في طب الأسنان — جامعة الحسن الثاني، الدار البيضاء</li>
+          <li>تكوين مستمر في تقويم الأسنان (تقويم ثابت ومتحرك)</li>
+          <li>تكوين في زرع الأسنان والتعويضات الثابتة</li>
+          <li>عضو جمعية أطباء الأسنان — فرع الدار البيضاء</li>
+        </ul>
+        <div class="stats">
+          <div class="stat"><b>+12</b><span>سنة خبرة</span></div>
+          <div class="stat"><b>+4000</b><span>حالة معالجة</span></div>
+          <div class="stat"><b>4.8</b><span>تقييم المرضى</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hours" class="reveal">
+    <div class="section-head">
+      <h3>أوقات العمل</h3>
+      <p>الحجز المسبق أفضل لضمان موعد في الوقت اللي بغيتي.</p>
+    </div>
+    <div class="hours-list" id="hoursList"></div>
+  </section>
+
+  <section id="location" class="reveal">
+    <div class="section-head">
+      <h3>الموقع</h3>
+    </div>
+    <div class="loc-grid">
+      <div class="card">
+        <div class="loc-line">
+          <span class="ico">📍</span>
+          <span><b>العنوان:</b> <span id="locAddress">رقم 12، شارع المثال، حي النموذج، الدار البيضاء</span></span>
+        </div>
+        <div class="loc-line" style="margin-top:9px">
+          <span class="ico">🚶</span>
+          <span><b>كيف تصل إلينا:</b> <span id="locHow">من شارع محمد الخامس، دخل زنقة المثال، العيادة على اليمين مقابل صيدلية النموذج — الطابق الأول.</span></span>
+        </div>
+        <div class="loc-line" style="margin-top:9px">
+          <span class="ico">🅿️</span>
+          <span><b>الركن:</b> موقف مجاني قدام العيادة وفي الزنقة المجاورة.</span>
+        </div>
+        <a class="btn btn-primary" id="mapBtn" href="#" target="_blank" rel="noopener noreferrer" style="margin-top:13px;width:100%">🗺️ افتح الموقع على الخريطة</a>
+      </div>
+      <div class="map-box">
+        <div class="pin">📍</div>
+        <p><b id="mapBoxName">عيادة النور لطب الأسنان</b><br><span id="mapBoxAddr">رقم 12، شارع المثال، حي النموذج — الدار البيضاء</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="reveal">
+    <div class="section-head">
+      <h3>حجز موعد</h3>
+      <p>عمّر البيانات، وتُرسل مباشرة إلى واتساب العيادة مع كل التفاصيل.</p>
+    </div>
+    <form class="form-card" id="bookingForm" novalidate>
+      <div class="form-note">
+        عند الإرسال، يتفتح واتساب العيادة برسالة فيها اسمك، رقمك، الخدمة، واليوم والوقت اللي اخترتيه. ما كاين حتى تسجيل ولا حساب.
+      </div>
+      <div class="form-error" id="formError"></div>
+
+      <div class="field">
+        <label for="fName">الاسم الكامل <span class="req">*</span></label>
+        <input id="fName" name="name" type="text" placeholder="مثال: يوسف العلمي" autocomplete="name" required>
+      </div>
+
+      <div class="field">
+        <label for="fPhone">رقم الهاتف <span class="req">*</span></label>
+        <input id="fPhone" name="phone" type="tel" placeholder="06 12 34 56 78" inputmode="tel" autocomplete="tel" required>
+      </div>
+
+      <div class="field">
+        <label for="fService">الخدمة المطلوبة <span class="req">*</span></label>
+        <select id="fService" name="service" required>
+          <option value="">اختر الخدمة</option>
+        </select>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="fDate">اليوم المفضل <span class="req">*</span></label>
+          <input id="fDate" name="date" type="date" required>
+        </div>
+        <div class="field">
+          <label for="fTime">الوقت المفضل <span class="req">*</span></label>
+          <select id="fTime" name="time" required>
+            <option value="">اختر الوقت</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="fNote">ملاحظة (اختياري)</label>
+        <input id="fNote" name="note" type="text" placeholder="مثال: عندي وجع في الضرس السفلي">
+      </div>
+
+      <button class="btn btn-submit" type="submit">💬 إرسال الطلب عبر واتساب</button>
+      <p class="form-foot">الطلب يُرسل كرسالة واتساب — الحجز يُأكَّد بعد رد العيادة.</p>
+    </form>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <h5 id="footerName">عيادة النور لطب الأسنان</h5>
+    <div class="footer-links">
+      <a id="footerPhone" href="tel:0600000000">📞 <span id="footerPhoneText">06 00 00 00 00</span></a>
+      <a id="footerWa" href="#" target="_blank" rel="noopener noreferrer">💬 واتساب العيادة</a>
+      <a id="footerMap" href="#" target="_blank" rel="noopener noreferrer">📍 <span id="footerAddr">رقم 12، شارع المثال، حي النموذج — الدار البيضاء</span></a>
+    </div>
+    <div class="footer-brand">
+      © <span id="year">2026</span> <span id="footerBrandName">عيادة النور لطب الأسنان</span> — جميع الحقوق محفوظة<br>
+      تصميم وبرمجة <a href="https://abdotech.abdotechnologie.workers.dev/" target="_blank" rel="noopener noreferrer">Abdo Technologie</a>
+    </div>
+  </div>
+</footer>
+
+<div class="action-bar">
+  <a class="btn btn-primary" href="#booking">📅 احجز موعد</a>
+  <a class="btn" id="barWa" href="#" target="_blank" rel="noopener noreferrer" style="background:var(--whatsapp);color:#fff">💬 واتساب</a>
+</div>
+
+<script>
+/* =========================================================
+   1) بيانات العيادة — بدّل هاد القيم فقط
+   ========================================================= */
+const CLINIC = {
+  name: "عيادة النور لطب الأسنان",
+  shortSub: "طب وتقويم الأسنان — الدار البيضاء",
+  doctor: "د. نور الحسني",
+  specialty: "طبيب أسنان عام — تقويم وزرع الأسنان",
+  role: "طبيب أسنان عام، متخصص في تقويم وزرع الأسنان",
+  lead: "عيادة حديثة تعتني بابتسامتك في جو مريح، مع مواعيد مرنة وأسعار واضحة قبل بدء العلاج.",
+  experience: 12,
+  area: "حي النموذج — الدار البيضاء",
+  phoneDisplay: "06 00 00 00 00",   // ← رقم تجريبي، بدّله
+  phoneTel: "+212600000000",        // ← للتلفون
+  whatsapp: "212600000000",         // ← رقم واتساب بالأرقام فقط (بدون + وبدون أصفار في البداية)
+  address: "رقم 12، شارع المثال، حي النموذج، الدار البيضاء",
+  mapQuery: "شارع المثال حي النموذج الدار البيضاء",
+  howToGet: "من شارع محمد الخامس، دخل زنقة المثال، العيادة على اليمين مقابل صيدلية النموذج — الطابق الأول.",
+  hours: [
+    { day: "الاثنين",  open: "09:00", close: "19:00" },
+    { day: "الثلاثاء", open: "09:00", close: "19:00" },
+    { day: "الأربعاء", open: "09:00", close: "19:00" },
+    { day: "الخميس",   open: "09:00", close: "19:00" },
+    { day: "الجمعة",   open: "14:00", close: "19:00" },
+    { day: "السبت",    open: "09:00", close: "15:00" },
+    { day: "الأحد",    open: null,    close: null    }
+  ],
+  services: [
+    { icon:"🩺", name:"استشارة وفحص أولي", price:"150 – 250 د.م",
+      desc:"فحص شامل للفم والأسنان مع خطة علاج مكتوبة وثمن واضح قبل ما تبدا." },
+    { icon:"✨", name:"تنظيف الأسنان", price:"300 – 500 د.م",
+      desc:"إزالة التكلس والتصبغات بجهاز الموجات، وجلسة تلميع باش يرجع اللون الطبيعي." },
+    { icon:"🦷", name:"حشوة الأسنان", price:"250 – 450 د.م",
+      desc:"حشو تجميلي بلون السن للثقوب الصغيرة والمتوسطة، في جلسة واحدة." },
+    { icon:"🩹", name:"خلع سن", price:"200 – 400 د.م",
+      desc:"خلع بسيط أو خلع ضرس العقل، بتخدير موضعي وعناية بعد الجلسة." },
+    { icon:"💉", name:"علاج العصب (سحب العصب)", price:"800 – 1500 د.م",
+      desc:"علاج الألم والالتهاب داخل السن والحفاظ عليه بدل الخلع، على جلسة أو جوج." },
+    { icon:"☀️", name:"تبييض الأسنان", price:"1500 – 3000 د.م",
+      desc:"تبييض في العيادة بجهاز LED، نتيجة واضحة من الجلسة الأولى." },
+    { icon:"👑", name:"تيجان (تلبيسة)", price:"1800 – 3500 د.م",
+      desc:"تلبيسة زيركون أو سيراميك باش تتقوى السن وتترجع ليه الشكل الطبيعي." },
+    { icon:"😬", name:"تقويم الأسنان", price:"15000 – 35000 د.م",
+      desc:"تقويم ثابت أو متحرك، مع خطة علاج كاملة ومتابعة شهرية. الثمن للعلاج كامل." },
+    { icon:"🔩", name:"زرع الأسنان", price:"5000 – 9000 د.م",
+      desc:"غرسة تيتانيوم مع التاج، بعد تصوير ودراسة الحالة. الثمن للغرسة الواحدة." }
+  ]
+};
+
+/* =========================================================
+   2) تعبئة الصفحة من البيانات
+   ========================================================= */
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const waLink = (msg) => `https://wa.me/${CLINIC.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
+const mapLink = () => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CLINIC.mapQuery)}`;
+
+function fillStatic(){
+  document.title = CLINIC.name;
+  $("brandName").textContent = CLINIC.name;
+  $("brandSub").textContent = CLINIC.shortSub;
+  $("heroDoctor").textContent = CLINIC.doctor;
+  $("heroSpecialty").textContent = CLINIC.specialty;
+  $("heroLead").textContent = CLINIC.lead;
+  $("heroArea").textContent = CLINIC.area;
+  $("factExperience").textContent = "+" + CLINIC.experience;
+  $("aboutName").textContent = CLINIC.doctor;
+  $("aboutRole").textContent = CLINIC.role;
+  $("locAddress").textContent = CLINIC.address;
+  $("locHow").textContent = CLINIC.howToGet;
+  $("mapBoxName").textContent = CLINIC.name;
+  $("mapBoxAddr").textContent = CLINIC.address;
+  $("footerName").textContent = CLINIC.name;
+  $("footerBrandName").textContent = CLINIC.name;
+  $("footerAddr").textContent = CLINIC.address;
+  $("headerPhoneText").textContent = CLINIC.phoneDisplay;
+  $("footerPhoneText").textContent = CLINIC.phoneDisplay;
+  $("headerPhone").href = "tel:" + CLINIC.phoneTel;
+  $("footerPhone").href = "tel:" + CLINIC.phoneTel;
+  $("year").textContent = new Date().getFullYear();
+
+  const greet = `مرحباً ${CLINIC.name} 🦷\nبغيت نسول على موعد.`;
+  ["headerWa","heroWa","footerWa","barWa"].forEach(id => $(id).href = waLink(greet));
+  ["mapBtn","footerMap"].forEach(id => $(id).href = mapLink());
+}
+
+function renderServices(){
+  $("servicesGrid").innerHTML = CLINIC.services.map((s, i) => `
+    <article class="service">
+      <div class="service-icon">${esc(s.icon)}</div>
+      <div class="service-body">
+        <h4>${esc(s.name)}</h4>
+        <p>${esc(s.desc)}</p>
+        <div class="service-foot">
+          <span class="price">${esc(s.price)}</span>
+          <button type="button" class="service-pick" data-service="${esc(s.name)}">احجز هاد الخدمة ←</button>
+        </div>
+      </div>
+    </article>`).join("");
+
+  const sel = $("fService");
+  CLINIC.services.forEach(s => {
+    const o = document.createElement("option");
+    o.value = s.name; o.textContent = s.name;
+    sel.appendChild(o);
+  });
+  const other = document.createElement("option");
+  other.value = "استشارة عامة / غير متأكد";
+  other.textContent = "غير متأكد — استشارة عامة";
+  sel.appendChild(other);
+}
+
+function renderHours(){
+  // getDay(): 0=الأحد … 6=السبت  |  ترتيبنا يبدا بالاثنين
+  const order = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+  const todayName = order[new Date().getDay()];
+  const list = [];
+  // الاثنين أولاً
+  const sorted = CLINIC.hours.slice().sort((a,b) => {
+    const idx = d => (order.indexOf(d) + 6) % 7; // الاثنين=0
+    return idx(a.day) - idx(b.day);
+  });
+  sorted.forEach(h => {
+    const isToday = h.day === todayName;
+    const closed = !h.open;
+    list.push(`
+      <div class="hours-row ${isToday ? "today" : ""} ${closed ? "closed" : ""}">
+        <span class="day">${esc(h.day)}${isToday ? '<span class="today-tag">اليوم</span>' : ""}</span>
+        <span class="time">${closed ? "مغلق" : esc(h.open) + " – " + esc(h.close)}</span>
+      </div>`);
+  });
+  $("hoursList").innerHTML = list.join("");
+
+  const t = CLINIC.hours.find(h => h.day === todayName);
+  $("factToday").textContent = (t && t.open) ? `مفتوح اليوم ${t.open} – ${t.close}` : "مغلق اليوم";
+}
+
+function renderTimeSlots(){
+  const sel = $("fTime");
+  const start = 9, end = 19;
+  for (let h = start; h <= end; h++){
+    for (const m of [0, 30]){
+      if (h === end && m === 30) continue;
+      const hh = String(h).padStart(2,"0");
+      const mm = String(m).padStart(2,"0");
+      const o = document.createElement("option");
+      o.value = `${hh}:${mm}`;
+      o.textContent = `${hh}:${mm}`;
+      sel.appendChild(o);
+    }
+  }
+}
+
+/* =========================================================
+   3) نموذج الحجز → واتساب
+   ========================================================= */
+function buildMessage(d){
+  return [
+    `مرحباً ${CLINIC.name} 🦷`,
+    `بغيت نحجز موعد:`,
+    ``,
+    `👤 الاسم: ${d.name}`,
+    `📞 الهاتف: ${d.phone}`,
+    `🦷 الخدمة: ${d.service}`,
+    `📅 اليوم المفضل: ${d.date}`,
+    `🕒 الوقت المفضل: ${d.time}`,
+    ...(d.note ? [`📝 ملاحظة: ${d.note}`] : []),
+    ``,
+    `(الطلب مُرسل من الموقع)`
+  ].join("\n");
+}
+
+function showError(msg){
+  const el = $("formError");
+  el.textContent = msg;
+  el.classList.add("show");
+}
+
+function initForm(){
+  const form = $("bookingForm");
+  const dateInput = $("fDate");
+  const today = new Date();
+  const iso = d => d.toISOString().slice(0,10);
+  dateInput.min = iso(today);
+  dateInput.max = iso(new Date(today.getTime() + 1000*60*60*24*90));
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    $("formError").classList.remove("show");
+
+    const data = {
+      name: $("fName").value.trim(),
+      phone: $("fPhone").value.trim(),
+      service: $("fService").value,
+      date: $("fDate").value,
+      time: $("fTime").value,
+      note: $("fNote").value.trim()
+    };
+
+    if (!data.name || data.name.length < 3) return showError("عافاك كتب الاسم الكامل.");
+    if (!/^[0-9+\s().-]{8,20}$/.test(data.phone)) return showError("الرقم ماشي صحيح — كتب رقم هاتف صالح.");
+    if (!data.service) return showError("اختر الخدمة المطلوبة.");
+    if (!data.date) return showError("اختر اليوم اللي بغيتي.");
+    if (!data.time) return showError("اختر الوقت المفضل.");
+
+    window.open(waLink(buildMessage(data)), "_blank", "noopener,noreferrer");
+  });
+
+  document.querySelectorAll(".service-pick").forEach(btn => {
+    btn.addEventListener("click", () => {
+      $("fService").value = btn.dataset.service;
+      $("booking").scrollIntoView({behavior:"smooth", block:"start"});
+      setTimeout(() => $("fName").focus({preventScroll:true}), 450);
+    });
+  });
+}
+
+/* =========================================================
+   4) الوضع الليلي + حركات الظهور
+   ========================================================= */
+function initTheme(){
+  const btn = $("themeBtn");
+  const store = {
+    get(k){ try { return localStorage.getItem(k); } catch(e){ return null; } },
+    set(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
+  };
+  if (store.get("clinic_theme") === "dark") { document.body.classList.add("dark-mode"); btn.textContent = "☀️"; }
+  btn.addEventListener("click", () => {
+    const dark = document.body.classList.toggle("dark-mode");
+    btn.textContent = dark ? "☀️" : "🌙";
+    store.set("clinic_theme", dark ? "dark" : "light");
+  });
+}
+
+function initReveal(){
+  const items = document.querySelectorAll(".reveal");
+  if (!("IntersectionObserver" in window)) { items.forEach(i => i.classList.add("in")); return; }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(en => { if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+  }, { threshold: 0.08 });
+  items.forEach(i => io.observe(i));
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  fillStatic();
+  renderServices();
+  renderHours();
+  renderTimeSlots();
+  initForm();
+  initTheme();
+  initReveal();
+});
+</script>
+</body>
+</html>
