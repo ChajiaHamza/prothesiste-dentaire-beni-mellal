@@ -619,6 +619,17 @@ const esc = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;","
 const waLink = (msg) => `https://wa.me/${LAB.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
 const mapLink = () => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(LAB.mapQuery)}`;
 
+/* فتح واتساب في نافذة جديدة — عبر رابط حقيقي، يعمل حتى لو منع المتصفح النوافذ المنبثقة */
+function openWa(url){
+  const a = document.createElement("a");
+  a.href = url;
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+
 function fillStatic(){
   document.title = LAB.name + " — بني ملال";
   $("brandName").textContent = LAB.name;
@@ -730,7 +741,7 @@ function initForm(){
     if (!d.units || Number(d.units) < 1) return fail("كتب عدد الوحدات.");
     if (!d.deadline) return fail("اختر الأجل المطلوب.");
 
-    window.open(waLink(buildMessage(d)), "_blank", "noopener,noreferrer");
+    openWa(waLink(buildMessage(d)));
   });
 }
 
