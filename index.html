@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>عيادة د. أولمان ياسين لطب الأسنان — بني ملال</title>
-<meta name="description" content="عيادة د. أولمان ياسين لطب الأسنان ببني ملال: فحص، تنظيف، حشوات، علاج العصب، تبييض، تيجان وتقويم. حجز المواعيد عبر واتساب.">
+<title>أولمان ياسين — مرمم أسنان، بني ملال</title>
+<meta name="description" content="أولمان ياسين، مرمم أسنان ببني ملال: أبراي عادية وسيليكون، أطقم كاملة. الأسعار والتخفيضات وحجز المواعيد عبر واتساب.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -34,14 +34,12 @@
   img{max-width:100%;display:block}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 
-  /* proposal bar */
   .proposal{
     background:var(--surface);border-bottom:1px solid var(--line);
     font-size:11.5px;color:var(--muted);text-align:center;padding:7px 16px;
   }
   .proposal b{color:var(--body);font-weight:600}
 
-  /* header */
   header{
     position:sticky;top:0;z-index:40;background:rgba(250,249,246,.94);
     backdrop-filter:saturate(1.2) blur(8px);border-bottom:1px solid var(--line);
@@ -81,7 +79,6 @@
   @media(min-width:560px){.tel{display:inline-block}}
   @media(min-width:900px){nav.main{display:flex}.head{height:76px}}
 
-  /* hero */
   .hero{padding:52px 0 46px;border-bottom:1px solid var(--line)}
   .hero-grid{display:grid;gap:36px}
   .eyebrow{
@@ -93,8 +90,11 @@
     font-family:'Amiri',Georgia,serif;font-weight:400;color:var(--ink);
     font-size:clamp(30px,7.2vw,50px);line-height:1.3;
   }
-  h1 em{font-style:normal;color:var(--accent)}
-  .hero p.lead{font-size:15px;line-height:2.05;color:var(--body);margin-top:20px;max-width:52ch;font-weight:300}
+  .hero .role{
+    font-size:14px;color:var(--accent);font-weight:500;margin-top:10px;letter-spacing:.3px;
+  }
+  .hero .role .fr{color:var(--muted);font-weight:400;font-size:12px;letter-spacing:.8px;display:block;margin-top:2px}
+  .hero p.lead{font-size:15px;line-height:2.05;color:var(--body);margin-top:18px;max-width:52ch;font-weight:300}
   .hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
   .hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font-size:12px;color:var(--muted)}
   .hero-meta span{display:inline-flex;align-items:center;gap:7px}
@@ -114,7 +114,6 @@
     .hero p.lead{font-size:16px}
   }
 
-  /* sections */
   section{padding:52px 0;border-bottom:1px solid var(--line)}
   .sec-head{margin-bottom:34px;max-width:60ch}
   .sec-head .num{font-size:11px;letter-spacing:2px;color:var(--accent);font-weight:500;display:block;margin-bottom:12px}
@@ -125,24 +124,33 @@
   .sec-head p{margin-top:12px;font-size:14px;color:var(--body);font-weight:300;line-height:2}
   @media(min-width:900px){section{padding:76px 0}.sec-head{margin-bottom:44px}}
 
-  /* services list */
-  .grid-services{display:grid;gap:0;border-top:1px solid var(--line)}
-  .item{
-    padding:22px 0;border-bottom:1px solid var(--line);
-    display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;
+  /* price table */
+  .ptable{border-top:1px solid var(--line)}
+  .prow{
+    display:grid;grid-template-columns:1fr auto;gap:6px 18px;
+    padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline;
   }
-  .item .n{font-family:'Amiri',serif;font-size:13px;color:var(--muted);padding-top:5px;min-width:26px}
-  .item h3{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:5px;display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
-  .item h3 .price{
-    font-size:11.5px;font-weight:500;color:var(--accent);
-    border:1px solid rgba(0,81,255,.22);background:rgba(0,81,255,.04);
-    padding:2px 9px;border-radius:2px;white-space:nowrap;
+  .prow .k{color:var(--ink);font-weight:500;font-size:14.5px}
+  .prow .k .sub{display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:2px;letter-spacing:.4px}
+  .prow .v{
+    font-family:'Amiri',serif;font-size:19px;color:var(--ink);
+    white-space:nowrap;text-align:left;
   }
-  .item p{font-size:13.5px;color:var(--body);font-weight:300;line-height:1.95}
-  @media(min-width:760px){.grid-services{grid-template-columns:1fr 1fr;column-gap:56px}}
+  .prow .v small{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:11.5px;color:var(--muted);font-weight:400}
+  .prow .tag{
+    grid-column:1 / -1;font-size:11.5px;color:var(--accent);font-weight:500;
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .prow .tag::before{content:"";width:4px;height:4px;background:var(--accent);border-radius:50%}
+  .prow .tag.muted{color:var(--muted)}
+  .prow .tag.muted::before{background:var(--line-strong)}
+  .callout{
+    margin-top:22px;padding:16px 18px;border:1px solid var(--line);background:var(--surface);
+    font-size:13px;font-weight:300;line-height:1.95;
+  }
+  .callout b{color:var(--ink);font-weight:600}
   .note{font-size:12px;color:var(--muted);margin-top:16px;font-weight:300;line-height:1.9}
 
-  /* two col */
   .two{display:grid;gap:30px}
   .two .col p{font-size:14px;font-weight:300;line-height:2.1}
   .two .col p + p{margin-top:14px}
@@ -151,14 +159,7 @@
   .facts dt{color:var(--muted);font-size:12.5px}
   .facts dd{color:var(--ink);font-weight:500;text-align:left}
   @media(min-width:900px){.two{grid-template-columns:1.25fr .85fr;gap:64px}}
-  .creds{list-style:none;margin-top:20px;border-top:1px solid var(--line)}
-  .creds li{
-    display:flex;gap:10px;align-items:flex-start;padding:11px 0;
-    border-bottom:1px solid var(--line);font-size:13px;font-weight:300;color:var(--body);
-  }
-  .creds li::before{content:"";width:5px;height:5px;background:var(--accent);border-radius:50%;margin-top:11px;flex-shrink:0}
 
-  /* hours + contact */
   .duo{display:grid;gap:34px}
   @media(min-width:820px){.duo{grid-template-columns:1fr 1fr;gap:64px}}
   .block h3{font-family:'Amiri',serif;font-size:17px;font-weight:400;color:var(--ink);margin-bottom:16px}
@@ -172,7 +173,6 @@
   .contact-line b{color:var(--ink);font-weight:500;display:block;font-size:13px;margin-bottom:2px}
   .contact-line span{font-weight:300;color:var(--body)}
 
-  /* form */
   .form-wrap{border:1px solid var(--line);background:var(--surface);padding:26px 22px}
   .field{margin-bottom:18px}
   .field label{display:block;font-size:12px;font-weight:500;color:var(--ink);margin-bottom:7px}
@@ -198,7 +198,6 @@
   .submit{width:100%;margin-top:4px}
   .form-foot{font-size:11px;color:var(--muted);text-align:center;margin-top:14px;font-weight:300}
 
-  /* footer */
   footer{padding:44px 0 34px;background:var(--surface);border-top:1px solid var(--line)}
   .foot{display:grid;gap:26px}
   .foot .fname{font-family:'Amiri',serif;font-size:19px;color:var(--ink);margin-bottom:8px}
@@ -210,7 +209,6 @@
   .credit a{color:var(--accent)}
   @media(min-width:820px){.foot{grid-template-columns:1.4fr 1fr;align-items:start}footer{padding:56px 0 40px}}
 
-  /* mobile bar */
   .bar{position:fixed;bottom:0;right:0;left:0;z-index:50;background:var(--surface);border-top:1px solid var(--line);padding:10px 14px;display:flex;gap:10px}
   .bar .btn{flex:1;font-size:13px;padding:11px 8px}
   body{padding-bottom:74px}
@@ -232,16 +230,16 @@
     <div class="brand">
       <div class="mark">أ</div>
       <div class="brand-txt">
-        <strong id="brandName">عيادة د. أولمان ياسين لطب الأسنان</strong>
-        <span id="brandSub">Cabinet Dentaire</span>
+        <strong id="brandName">أولمان ياسين — مرمم أسنان</strong>
+        <span id="brandSub">Prothésiste Dentaire</span>
       </div>
     </div>
     <nav class="main">
-      <a href="#services">الخدمات</a>
-      <a href="#about">عن الطبيب</a>
+      <a href="#prices">الأسعار</a>
+      <a href="#about">عن المرمّم</a>
       <a href="#hours">أوقات العمل</a>
       <a href="#location">الموقع</a>
-      <a href="#form">حجز موعد</a>
+      <a href="#form">طلب موعد</a>
     </nav>
     <div class="head-act">
       <a class="tel" id="headTel" href="tel:+212623106750">06 23 10 67 50</a>
@@ -255,42 +253,47 @@
   <section class="hero" style="border-bottom:1px solid var(--line)">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow">عيادة أسنان · بني ملال</div>
-        <h1 id="heroTitle">د. أولمان ياسين</h1>
+        <div class="eyebrow">بني ملال · ولد يعيش</div>
+        <h1 id="heroName">أولمان ياسين</h1>
+        <div class="role" id="heroRole">مرمم أسنان<span class="fr">Prothésiste dentaire</span></div>
         <p class="lead" id="heroLead">
-          عيادة أسنان في بني ملال تعتني بابتسامتك في جو هادئ ومريح، بمواعيد منظمة وشرح واضح لكل مرحلة من العلاج قبل بدئه.
+          أبراي وأطقم أسنان تُصنع على المقاس، بأسعار واضحة وتخفيضات لمن يطلب أكثر من سن واحد. الاستقبال بموعد، والتواصل مباشرة عبر واتساب.
         </p>
         <div class="hero-cta">
-          <a class="btn btn-primary" href="#form">احجز موعدك</a>
+          <a class="btn btn-primary" href="#form">طلب موعد</a>
           <a class="btn btn-line" id="heroWa" href="#" target="_blank" rel="noopener noreferrer">استفسر على واتساب</a>
         </div>
         <div class="hero-meta">
-          <span id="metaSpecialty">طب وتجميل الأسنان</span>
-          <span>بني ملال — طريق المطار</span>
+          <span>أبراي عادية وسيليكون</span>
+          <span>أطقم كاملة</span>
           <span id="metaToday">مفتوح اليوم</span>
         </div>
       </div>
       <aside class="hero-aside">
         <h2>معلومات سريعة</h2>
         <dl>
-          <div><dt>العنوان</dt><dd id="asideAddr">ولد يعيش، بني ملال</dd></div>
+          <div><dt>أبراي عادية</dt><dd>150 درهم</dd></div>
+          <div><dt>أبراي سيليكون</dt><dd>350 درهم</dd></div>
+          <div><dt>طقم كامل</dt><dd>من 1700 درهم</dd></div>
           <div><dt>الهاتف</dt><dd dir="ltr" id="asidePhone">06 23 10 67 50</dd></div>
-          <div><dt>الحجز</dt><dd>عبر واتساب أو الهاتف</dd></div>
-          <div><dt>أول زيارة</dt><dd>فحص وتشخيص</dd></div>
         </dl>
       </aside>
     </div>
   </section>
 
-  <section id="services">
+  <section id="prices">
     <div class="wrap">
       <div class="sec-head rv">
         <span class="num">01</span>
-        <h2>الخدمات</h2>
-        <p>كل حالة تُفحص أولاً، ويُشرح العلاج والثمن قبل البدء فيه.</p>
+        <h2>الأسعار</h2>
+        <p>الأسعار كما هي معروضة، والتخفيضات تُتفق عند الطلب حسب عدد الأسنان.</p>
       </div>
-      <div class="grid-services rv" id="servicesGrid"></div>
-      <p class="note" id="priceNote">الأسعار أعلاه تقديرية للعرض، وتُعدّل حسب الحالة.</p>
+      <div class="ptable rv" id="priceTable"></div>
+      <div class="callout rv">
+        <b>تخفيض أكبر لمن يطلب أكثر من 3 أسنان.</b><br>
+        التخفيض يُحسب حسب الحالة وعدد الأسنان المطلوبة، ويُتفق عليه قبل بدء العمل.
+      </div>
+      <p class="note" id="priceNote">الأسعار بالدرهم المغربي، وتُحدَّد نهائياً بعد رؤية الحالة.</p>
     </div>
   </section>
 
@@ -300,16 +303,16 @@
         <div class="col rv">
           <div class="sec-head" style="margin-bottom:20px">
             <span class="num">02</span>
-            <h2>عن الطبيب</h2>
+            <h2>عن المرمّم</h2>
           </div>
-          <p id="aboutBody">طبيب أسنان في بني ملال، يستقبل المرضى في عيادة بطريق المطار. العمل يبدأ بالفحص والتشخيص، ثم خطة علاج واضحة: ما هو ضروري الآن، وما يمكن تأجيله، والثمن قبل كل خطوة.</p>
-          <ul class="creds" id="credsList"></ul>
+          <p id="aboutBody1">مرمم أسنان ببني ملال، يصنع الأبراي والأطقم على المقاس، ويتابع كل حالة من أخذ المقاس إلى التسليم.</p>
+          <p id="aboutBody2">العمل مباشرة مع الشخص، بلا وسطاء: يُشرح الثمن والتخفيض قبل البدء، وأي تعديل بعد التركيب يُنجز في أقرب وقت.</p>
         </div>
         <dl class="facts rv">
-          <div><dt>التخصص</dt><dd id="factSpecialty">طب وتجميل الأسنان</dd></div>
+          <div><dt>التخصص</dt><dd>تركيبات وأطقم الأسنان</dd></div>
           <div><dt>المدينة</dt><dd>بني ملال</dd></div>
           <div><dt>الاستقبال</dt><dd>بموعد مسبق</dd></div>
-          <div><dt>اللغات</dt><dd>العربية · الفرنسية</dd></div>
+          <div><dt>التخفيض</dt><dd>أكثر من 3 أسنان</dd></div>
         </dl>
       </div>
     </div>
@@ -329,7 +332,7 @@
         <div class="block rv">
           <h3>ملاحظة</h3>
           <p style="font-size:13.5px;font-weight:300;line-height:2">
-            المواعيد تُؤكَّد عبر واتساب أو الهاتف. الحالات المستعجلة تُستقبل حسب الإمكانية في نفس اليوم.
+            المواعيد تُؤكَّد عبر واتساب أو الهاتف. المقاس والتركيب يحتاجان زيارتين على الأقل حسب الحالة.
           </p>
         </div>
       </div>
@@ -350,7 +353,7 @@
           </div>
           <div class="contact-line">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h18M12 3v18"/></svg>
-            <div><b>كيف تصل إلينا</b><span id="howToGet">من طريق المطار، الرقم 8 على الواجهة — العيادة في الطابق الأرضي.</span></div>
+            <div><b>كيف تصل إلينا</b><span id="howToGet">من طريق المطار، الرقم 8 على الواجهة — الطابق الأرضي.</span></div>
           </div>
           <div style="margin-top:18px">
             <a class="btn btn-line" id="mapBtn" href="#" target="_blank" rel="noopener noreferrer">افتح الموقع على الخريطة</a>
@@ -364,7 +367,7 @@
           </div>
           <div class="contact-line" style="border-bottom:none">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            <div><b>الحجز</b><span>عبر الاستمارة أسفله أو واتساب</span></div>
+            <div><b>الطلب</b><span>عبر الاستمارة أسفله أو واتساب</span></div>
           </div>
         </div>
       </div>
@@ -375,12 +378,12 @@
     <div class="wrap">
       <div class="sec-head rv">
         <span class="num">05</span>
-        <h2>حجز موعد</h2>
-        <p>عمّر البيانات، وتُرسل مباشرة إلى واتساب العيادة مع كل التفاصيل.</p>
+        <h2>طلب موعد</h2>
+        <p>عمّر البيانات، وتُرسل مباشرة إلى واتساب مع كل التفاصيل.</p>
       </div>
       <form class="form-wrap rv" id="bookForm" novalidate>
         <div class="form-note">
-          عند الإرسال، يتفتح واتساب العيادة برسالة فيها اسمك، رقمك، الخدمة، واليوم والوقت المفضل. ما كاين حتى تسجيل ولا حساب.
+          عند الإرسال، يتفتح واتساب برسالة فيها اسمك، رقمك، طلبك، واليوم المفضل. ما كاين حتى تسجيل ولا حساب.
         </div>
         <div class="err" id="errBox"></div>
 
@@ -395,32 +398,24 @@
         </div>
 
         <div class="field">
-          <label for="fService">الخدمة المطلوبة <span class="req">*</span></label>
-          <select id="fService" required>
-            <option value="">اختر الخدمة</option>
+          <label for="fNeed">ما تحتاجه <span class="req">*</span></label>
+          <select id="fNeed" required>
+            <option value="">اختر الطلب</option>
           </select>
         </div>
 
-        <div class="two-col">
-          <div class="field">
-            <label for="fDate">اليوم المفضل <span class="req">*</span></label>
-            <input id="fDate" type="date" required>
-          </div>
-          <div class="field">
-            <label for="fTime">الوقت المفضل <span class="req">*</span></label>
-            <select id="fTime" required>
-              <option value="">اختر الوقت</option>
-            </select>
-          </div>
+        <div class="field">
+          <label for="fDate">اليوم المفضل <span class="req">*</span></label>
+          <input id="fDate" type="date" required>
         </div>
 
         <div class="field">
-          <label for="fNote">ملاحظة (اختياري)</label>
-          <textarea id="fNote" placeholder="مثال: عندي وجع في الضرس السفلي"></textarea>
+          <label for="fNote">تفاصيل إضافية (اختياري)</label>
+          <textarea id="fNote" placeholder="مثال: محتاج 4 أسنان، ولا تفصيل آخر"></textarea>
         </div>
 
         <button class="btn btn-primary submit" type="submit">إرسال الطلب عبر واتساب</button>
-        <p class="form-foot">الطلب يُرسل كرسالة واتساب — الموعد يُأكَّد بعد رد العيادة.</p>
+        <p class="form-foot">الطلب يُرسل كرسالة واتساب — الموعد يُأكَّد بعد الرد.</p>
       </form>
     </div>
   </section>
@@ -431,7 +426,7 @@
   <div class="wrap">
     <div class="foot">
       <div>
-        <div class="fname" id="footName">عيادة د. أولمان ياسين لطب الأسنان</div>
+        <div class="fname" id="footName">أولمان ياسين — مرمم أسنان</div>
         <p id="footAddr">طريق المطار، رقم 8 — ولد يعيش، بني ملال</p>
         <p style="margin-top:4px"><span dir="ltr">06 23 10 67 50</span></p>
       </div>
@@ -439,11 +434,11 @@
         <a id="footWa" href="#" target="_blank" rel="noopener noreferrer">واتساب</a>
         <a id="footTel" href="tel:+212623106750">اتصال</a>
         <a id="footMap" href="#" target="_blank" rel="noopener noreferrer">الخريطة</a>
-        <a href="#form">حجز موعد</a>
+        <a href="#form">طلب موعد</a>
       </div>
     </div>
     <div class="credit">
-      <span>© <span id="year">2026</span> <span id="creditName">عيادة د. أولمان ياسين</span> — جميع الحقوق محفوظة</span>
+      <span>© <span id="year">2026</span> <span id="creditName">أولمان ياسين</span> — جميع الحقوق محفوظة</span>
       <span>تصميم وبرمجة <a href="https://abdotech.abdotechnologie.workers.dev/" target="_blank" rel="noopener noreferrer">Abdo Technologie</a></span>
     </div>
   </div>
@@ -451,32 +446,28 @@
 
 <div class="bar">
   <a class="btn btn-line" id="barTel" href="tel:+212623106750">اتصال</a>
-  <a class="btn btn-primary" id="barWa" href="#" target="_blank" rel="noopener noreferrer">احجز موعد</a>
+  <a class="btn btn-primary" id="barWa" href="#" target="_blank" rel="noopener noreferrer">طلب موعد</a>
 </div>
 
 <script>
 /* =========================================================
-   بيانات العيادة — بدّل هاد القيم فقط
-   (القيم المعلّمة بـ ← نموذجية، خاص الطبيب يأكدها)
+   بيانات المرمّم — بدّل هاد القيم فقط
    ========================================================= */
-const CLINIC = {
-  name: "عيادة د. أولمان ياسين لطب الأسنان",
-  shortName: "عيادة د. أولمان ياسين",
-  doctor: "د. أولمان ياسين",
-  specialty: "طب وتجميل الأسنان",
-  latin: "Cabinet Dentaire",
-  lead: "عيادة أسنان في بني ملال تعتني بابتسامتك في جو هادئ ومريح، بمواعيد منظمة وشرح واضح لكل مرحلة من العلاج قبل بدئه.",
+const PRO = {
+  name: "أولمان ياسين",
+  fullName: "أولمان ياسين — مرمم أسنان",
+  role: "مرمم أسنان",
+  roleFr: "Prothésiste dentaire",
   phoneDisplay: "06 23 10 67 50",
   phoneTel: "+212623106750",
   whatsapp: "212623106750",
   address: "طريق المطار، رقم 8 — ولد يعيش، بني ملال",
   mapQuery: "ولد يعيش بني ملال طريق المطار 8",
-  howToGet: "من طريق المطار، الرقم 8 على الواجهة — العيادة في الطابق الأرضي.", // ← نموذجي
-  about: "طبيب أسنان في بني ملال، يستقبل المرضى في عيادة بطريق المطار. العمل يبدأ بالفحص والتشخيص، ثم خطة علاج واضحة: ما هو ضروري الآن، وما يمكن تأجيله، والثمن قبل كل خطوة.", // ← نموذجي
-  creds: [                                    // ← نموذجي بالكامل
-    "دكتور في طب الأسنان — جامعة الحسن الثاني، الدار البيضاء",
-    "تكوين مستمر في طب الأسنان التجميلي والتعويضات",
-    "ممارسة في عيادة خاصة ببني ملال"
+  howToGet: "من طريق المطار، الرقم 8 على الواجهة — الطابق الأرضي.",   // ← نموذجي
+  lead: "أبراي وأطقم أسنان تُصنع على المقاس، بأسعار واضحة وتخفيضات لمن يطلب أكثر من سن واحد. الاستقبال بموعد، والتواصل مباشرة عبر واتساب.",
+  about: [
+    "مرمم أسنان ببني ملال، يصنع الأبراي والأطقم على المقاس، ويتابع كل حالة من أخذ المقاس إلى التسليم.",
+    "العمل مباشرة مع الشخص، بلا وسطاء: يُشرح الثمن والتخفيض قبل البدء، وأي تعديل بعد التركيب يُنجز في أقرب وقت."
   ],
   hours: [                                    // ← نموذجي
     { day: "الاثنين",  open: "09:00", close: "18:00" },
@@ -487,17 +478,19 @@ const CLINIC = {
     { day: "السبت",    open: "09:00", close: "13:00" },
     { day: "الأحد",    open: null,    close: null    }
   ],
-  services: [                                 // الأسعار ← نموذجية
-    { name:"استشارة وفحص أولي",  price:"150 – 250 د.م", desc:"فحص شامل للفم والأسنان، مع خطة علاج وثمن واضح قبل البدء." },
-    { name:"تنظيف الأسنان",      price:"300 – 500 د.م", desc:"إزالة التكلس والتصبغات، وجلسة تلميع لاسترجاع اللون الطبيعي." },
-    { name:"حشوة الأسنان",       price:"250 – 450 د.م", desc:"حشو تجميلي بلون السن للثقوب الصغيرة والمتوسطة، في جلسة واحدة." },
-    { name:"خلع سن",             price:"200 – 400 د.م", desc:"خلع بسيط أو ضرس العقل، بتخدير موضعي وعناية بعد الجلسة." },
-    { name:"علاج العصب",         price:"800 – 1500 د.م", desc:"علاج الألم والالتهاب داخل السن والحفاظ عليه بدل الخلع." },
-    { name:"تبييض الأسنان",      price:"1500 – 3000 د.م", desc:"تبييض في العيادة بجهاز LED، بنتيجة واضحة من الجلسة الأولى." },
-    { name:"تيجان (تلبيسة)",     price:"1800 – 3500 د.م", desc:"تلبيسة زيركون أو سيراميك لتقوية السن واسترجاع شكله الطبيعي." },
-    { name:"تقويم الأسنان",      price:"15000 – 35000 د.م", desc:"تقويم ثابت أو متحرك، بخطة علاج كاملة ومتابعة شهرية." }
+  /* الأسعار كما كتبها هو — بلا زيادة ولا نقصان */
+  prices: [
+    { name:"أبراي عادية", sub:"Appareil", value:"150", unit:"درهم",
+      tag:"تخفيضات متوفرة" },
+    { name:"أبراي سيليكون", sub:"Appareil silicone · ضمان سنة", value:"350", unit:"درهم",
+      tag:"تخفيضات متوفرة" },
+    { name:"طقم كامل بدون سيليكون", sub:"بدون سيليكون", value:"من 1700", unit:"درهم",
+      tag:"الثمن حسب الجودة", muted:true },
+    { name:"طقم كامل سيليكون", sub:"Silicone", value:"متوفر", unit:"",
+      tag:"الثمن يُحدَّد حسب الحالة", muted:true }
   ],
-  priceNote: "الأسعار أعلاه تقديرية للعرض، وتُعدّل حسب الحالة."
+  priceNote: "الأسعار بالدرهم المغربي، وتُحدَّد نهائياً بعد رؤية الحالة.",
+  discountNote: "تخفيض أكبر لمن يطلب أكثر من 3 أسنان."
 };
 
 /* =========================================================
@@ -505,73 +498,62 @@ const CLINIC = {
    ========================================================= */
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const waLink = (msg) => `https://wa.me/${CLINIC.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
-const mapLink = () => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CLINIC.mapQuery)}`;
+const waLink = (msg) => `https://wa.me/${PRO.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
+const mapLink = () => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(PRO.mapQuery)}`;
 
 /* فتح واتساب في نافذة جديدة — عبر رابط حقيقي، يعمل حتى لو منع المتصفح النوافذ المنبثقة */
 function openWa(url){
   const a = document.createElement("a");
-  a.href = url;
-  a.target = "_blank";
-  a.rel = "noopener noreferrer";
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
+  a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
+  document.body.appendChild(a); a.click(); a.remove();
 }
 
 function fillStatic(){
-  document.title = CLINIC.name + " — بني ملال";
-  $("brandName").textContent = CLINIC.name;
-  $("brandSub").textContent = CLINIC.latin;
-  $("heroTitle").textContent = CLINIC.doctor;
-  $("heroLead").textContent = CLINIC.lead;
-  $("metaSpecialty").textContent = CLINIC.specialty;
-  $("factSpecialty").textContent = CLINIC.specialty;
-  $("asideAddr").textContent = CLINIC.address;
-  $("asidePhone").textContent = CLINIC.phoneDisplay;
-  $("phoneText").textContent = CLINIC.phoneDisplay;
-  $("addrText").textContent = CLINIC.address;
-  $("howToGet").textContent = CLINIC.howToGet;
-  $("aboutBody").textContent = CLINIC.about;
-  $("priceNote").textContent = CLINIC.priceNote;
-  $("footName").textContent = CLINIC.name;
-  $("footAddr").textContent = CLINIC.address;
-  $("creditName").textContent = CLINIC.shortName;
+  document.title = PRO.fullName + " — بني ملال";
+  $("brandName").textContent = PRO.fullName;
+  $("brandSub").textContent = PRO.roleFr;
+  $("heroName").textContent = PRO.name;
+  $("heroLead").textContent = PRO.lead;
+  $("asidePhone").textContent = PRO.phoneDisplay;
+  $("phoneText").textContent = PRO.phoneDisplay;
+  $("addrText").textContent = PRO.address;
+  $("howToGet").textContent = PRO.howToGet;
+  $("aboutBody1").textContent = PRO.about[0];
+  $("aboutBody2").textContent = PRO.about[1];
+  $("priceNote").textContent = PRO.priceNote;
+  $("footName").textContent = PRO.fullName;
+  $("footAddr").textContent = PRO.address;
+  $("creditName").textContent = PRO.name;
   $("year").textContent = new Date().getFullYear();
 
-  $("credsList").innerHTML = CLINIC.creds.map(c => `<li>${esc(c)}</li>`).join("");
-
-  const greet = `مرحباً ${CLINIC.shortName}\nبغيت نسول على موعد.`;
+  const greet = `مرحباً ${PRO.name}\nبغيت نسول على موعد.`;
   ["headWa","heroWa","footWa","barWa"].forEach(id => $(id).href = waLink(greet));
   ["mapBtn","footMap"].forEach(id => $(id).href = mapLink());
 }
 
-function renderServices(){
-  $("servicesGrid").innerHTML = CLINIC.services.map((s,i) => `
-    <article class="item">
-      <div class="n">${String(i+1).padStart(2,"0")}</div>
-      <div>
-        <h3>${esc(s.name)} <span class="price">${esc(s.price)}</span></h3>
-        <p>${esc(s.desc)}</p>
-      </div>
-    </article>`).join("");
+function renderPrices(){
+  $("priceTable").innerHTML = PRO.prices.map(p => `
+    <div class="prow">
+      <span class="k">${esc(p.name)}<span class="sub">${esc(p.sub)}</span></span>
+      <span class="v">${esc(p.value)} <small>${esc(p.unit)}</small></span>
+      <span class="tag ${p.muted ? "muted" : ""}">${esc(p.tag)}</span>
+    </div>`).join("");
 
-  const sel = $("fService");
-  CLINIC.services.forEach(s => {
+  const sel = $("fNeed");
+  PRO.prices.forEach(p => {
     const o = document.createElement("option");
-    o.value = s.name; o.textContent = s.name;
+    o.value = p.name; o.textContent = p.name;
     sel.appendChild(o);
   });
-  const other = document.createElement("option");
-  other.value = "استشارة عامة / غير متأكد";
-  other.textContent = "غير متأكد — استشارة عامة";
-  sel.appendChild(other);
+  ["إصلاح أو تعديل", "غير متأكد — أشرح في التفاصيل"].forEach(t => {
+    const o = document.createElement("option"); o.value = t; o.textContent = t; sel.appendChild(o);
+  });
 }
 
 function renderHours(){
   const order = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
   const today = order[new Date().getDay()];
-  const sorted = CLINIC.hours.slice().sort((a,b) => {
+  const sorted = PRO.hours.slice().sort((a,b) => {
     const idx = d => (order.indexOf(d) + 6) % 7;
     return idx(a.day) - idx(b.day);
   });
@@ -581,35 +563,22 @@ function renderHours(){
       <span class="t">${h.open ? esc(h.open) + " – " + esc(h.close) : "مغلق"}</span>
     </li>`).join("");
 
-  const t = CLINIC.hours.find(h => h.day === today);
+  const t = PRO.hours.find(h => h.day === today);
   $("metaToday").textContent = (t && t.open) ? `اليوم ${t.open} – ${t.close}` : "مغلق اليوم";
 }
 
-function renderTimeSlots(){
-  const sel = $("fTime");
-  for (let h = 9; h <= 18; h++){
-    for (const m of [0, 30]){
-      const hh = String(h).padStart(2,"0"), mm = String(m).padStart(2,"0");
-      const o = document.createElement("option");
-      o.value = `${hh}:${mm}`; o.textContent = `${hh}:${mm}`;
-      sel.appendChild(o);
-    }
-  }
-}
-
 /* =========================================================
-   نموذج الحجز → واتساب
+   نموذج الطلب → واتساب
    ========================================================= */
 function buildMessage(d){
   return [
-    `طلب موعد — ${CLINIC.name}`,
+    `طلب موعد — ${PRO.fullName}`,
     ``,
     `الاسم: ${d.name}`,
     `الهاتف: ${d.phone}`,
-    `الخدمة: ${d.service}`,
+    `الطلب: ${d.need}`,
     `اليوم المفضل: ${d.date}`,
-    `الوقت المفضل: ${d.time}`,
-    ...(d.note ? [`ملاحظة: ${d.note}`] : []),
+    ...(d.note ? [`تفاصيل: ${d.note}`] : []),
     ``,
     `(الطلب مُرسل من الموقع)`
   ].join("\n");
@@ -631,18 +600,16 @@ function initForm(){
     const d = {
       name: $("fName").value.trim(),
       phone: $("fPhone").value.trim(),
-      service: $("fService").value,
+      need: $("fNeed").value,
       date: $("fDate").value,
-      time: $("fTime").value,
       note: $("fNote").value.trim()
     };
     const fail = (m) => { err.textContent = m; err.classList.add("on"); err.scrollIntoView({block:"center"}); };
 
     if (d.name.length < 3) return fail("عافاك كتب الاسم الكامل.");
     if (!/^[0-9+\s().-]{8,20}$/.test(d.phone)) return fail("الرقم ماشي صحيح — كتب رقم هاتف صالح.");
-    if (!d.service) return fail("اختر الخدمة المطلوبة.");
+    if (!d.need) return fail("اختر ما تحتاجه.");
     if (!d.date) return fail("اختر اليوم المفضل.");
-    if (!d.time) return fail("اختر الوقت المفضل.");
 
     openWa(waLink(buildMessage(d)));
   });
@@ -659,9 +626,8 @@ function initReveal(){
 
 function boot(){
   fillStatic();
-  renderServices();
+  renderPrices();
   renderHours();
-  renderTimeSlots();
   initForm();
   initReveal();
 }
