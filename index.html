@@ -353,7 +353,7 @@
           </div>
           <div class="contact-line">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12h18M12 3v18"/></svg>
-            <div><b>كيف تصل إلينا</b><span id="howToGet">من طريق المطار، الرقم 8 على الواجهة — الطابق الأرضي.</span></div>
+            <div><b>كيف تصل إلينا</b><a id="howToGetLink" href="https://maps.app.goo.gl/fStNo3tyjzMvqnFg9" target="_blank" rel="noopener noreferrer"><span id="howToGet">من طريق المطار، الرقم 8 على الواجهة — الطابق الأرضي.</span></a></div>
           </div>
           <div style="margin-top:18px">
             <a class="btn btn-line" id="mapBtn" href="#" target="_blank" rel="noopener noreferrer">افتح الموقع على الخريطة</a>
@@ -439,7 +439,7 @@
     </div>
     <div class="credit">
       <span>© <span id="year">2026</span> <span id="creditName">أولمان ياسين</span> — جميع الحقوق محفوظة</span>
-      <span>تصميم وبرمجة <a href="https://abdotech.abdotechnologie.workers.dev/" target="_blank" rel="noopener noreferrer">Abdo Technologie</a></span>
+      <span><a href="https://abdotech.abdotechnologie.workers.dev/" target="_blank" rel="noopener noreferrer">Abdo Technologie</a></span>
     </div>
   </div>
 </footer>
@@ -499,7 +499,8 @@ const PRO = {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const waLink = (msg) => `https://wa.me/${PRO.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
-const mapLink = () => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(PRO.mapQuery)}`;
+/* رابط الموقع على الخريطة — كما أرسله صاحب العمل، بلا تغيير */
+const MAP_URL = "https://maps.app.goo.gl/fStNo3tyjzMvqnFg9";
 
 /* فتح واتساب في نافذة جديدة — عبر رابط حقيقي، يعمل حتى لو منع المتصفح النوافذ المنبثقة */
 function openWa(url){
@@ -528,7 +529,7 @@ function fillStatic(){
 
   const greet = `مرحباً ${PRO.name}\nبغيت نسول على موعد.`;
   ["headWa","heroWa","footWa","barWa"].forEach(id => $(id).href = waLink(greet));
-  ["mapBtn","footMap"].forEach(id => $(id).href = mapLink());
+  ["mapBtn","footMap","howToGetLink"].forEach(id => $(id).href = MAP_URL);
 }
 
 function renderPrices(){
