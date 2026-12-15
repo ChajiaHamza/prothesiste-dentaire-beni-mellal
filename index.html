@@ -586,7 +586,7 @@ function fillStatic(){
   $("footPhone").textContent = PRO.phoneDisplay;
   $("footPhone").href = "tel:" + PRO.phoneTel;
   $("addrText").textContent = PRO.address;
-  $("howToGet").textContent = PRO.howToGet;
+  { const el = $("howToGet"); if (el) el.textContent = PRO.howToGet; }
   $("aboutBody1").textContent = PRO.about[0];
   $("aboutBody2").textContent = PRO.about[1];
   $("priceNote").textContent = PRO.priceNote;
@@ -598,7 +598,7 @@ function fillStatic(){
 
   const greet = `مرحباً ${PRO.name}\nبغيت نسول على موعد.`;
   ["headWa","heroWa","footWa","barWa"].forEach(id => $(id).href = waLink(greet));
-  ["mapBtn","footMap","howToGetLink"].forEach(id => $(id).href = MAP_URL);
+  ["footMap"].forEach(id => { const el = $(id); if (el) el.href = MAP_URL; });
 }
 
 function renderPrices(){
@@ -705,4 +705,4 @@ if (document.readyState === "loading") document.addEventListener("DOMContentLoad
 else boot();
 </script>
 </body>
- </html>
+                 </html>
