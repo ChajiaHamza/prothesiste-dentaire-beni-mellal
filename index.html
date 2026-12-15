@@ -119,6 +119,15 @@
   .hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;font-size:12px;color:var(--muted)}
   .hero-meta span{display:inline-flex;align-items:center;gap:7px}
   .hero-meta span::before{content:"";width:4px;height:4px;background:var(--accent);border-radius:50%;flex-shrink:0}
+  .hero-live{display:flex;margin-top:12px}
+  .live-pill{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);
+    border:1px solid var(--line);border-radius:999px;padding:5px 13px;background:var(--surface)}
+  .live-pill .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0}
+  .live-pill b{font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
+  .live-pill .sep{color:var(--muted);margin:0 -2px}
+  .live-pill.is-closed{border-color:#e2cdc4;background:#f7ece8}
+  .live-pill.is-closed .dot{background:#b04a3a}
+  .live-pill.is-closed #liveState{color:#8f3a2c;font-weight:600}
   @media(min-width:900px){
     .hero{padding:78px 0 72px}
     .hero p.lead{font-size:16px;max-width:58ch}
@@ -323,6 +332,14 @@
           <span>أبراي عادية وسيليكون</span>
           <span>أطقم كاملة</span>
           <span id="metaToday">مفتوح اليوم</span>
+        </div>
+        <div class="hero-live">
+          <span id="livePill" class="live-pill">
+            <i class="dot"></i>
+            <b id="liveClock" dir="ltr">--:--</b>
+            <i class="sep">·</i>
+            <b id="liveState">مفتوح</b>
+          </span>
         </div>
       </div>
     </div>
@@ -638,6 +655,53 @@ function renderHours(){
 }
 
 /* =========================================================
+   ساعة المغرب الحية + مفتوح/مغلق (من نفس جدول الأوقات)
+   ========================================================= */
+const MA_TZ = "Africa/Casablanca";
+const AR_DAYS = ["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const DAY_KEYS = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
+
+function maNow(){
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: MA_TZ, weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+  }).formatToParts(new Date());
+  const get = k => (parts.find(p => p.type === k) || {}).value;
+  const hh = parseInt(get("hour"), 10) % 24;
+  const mm = parseInt(get("minute"), 10);
+  return { wd: DAY_KEYS[get("weekday")], hh: hh, mm: mm, mins: hh * 60 + mm };
+}
+
+function sessionsOf(h){
+  if (!h) return [];
+  if (Array.isArray(h.sessions) && h.sessions.length) return h.sessions;
+  return (h.open && h.close) ? [{ open: h.open, close: h.close }] : [];
+}
+
+function hhmm(v){
+  const p = String(v).split(":");
+  return (parseInt(p[0], 10) || 0) * 60 + (parseInt(p[1], 10) || 0);
+}
+
+function openNow(h, mins){
+  return sessionsOf(h).some(s => mins >= hhmm(s.open) && mins < hhmm(s.close));
+}
+
+function paintLive(){
+  const pill = $("livePill"), clockEl = $("liveClock"), st = $("liveState");
+  if (!pill || !clockEl || !st) return;
+  const n = maNow();
+  const h = PRO.hours.find(x => x.day === AR_DAYS[n.wd]);
+  const open = openNow(h, n.mins);
+  clockEl.textContent = String(n.hh).padStart(2, "0") + ":" + String(n.mm).padStart(2, "0");
+  st.textContent = open ? "مفتوح" : "مغلق";
+  pill.classList.toggle("is-closed", !open);
+}
+
+paintLive();
+setInterval(paintLive, 1000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) paintLive(); });
+
+/* =========================================================
    نموذج الطلب → واتساب
    ========================================================= */
 function buildMessage(d){
@@ -705,4 +769,4 @@ if (document.readyState === "loading") document.addEventListener("DOMContentLoad
 else boot();
 </script>
 </body>
-                 </html>
+ </html>
