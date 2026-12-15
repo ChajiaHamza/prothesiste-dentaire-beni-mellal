@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>أولمان ياسين — مرمم أسنان، بني ملال</title>
+<title>Laboratoire de prothèse dentaire OULMANE YASSINE — بني ملال</title>
 <meta name="description" content="أولمان ياسين، مرمم أسنان ببني ملال: أبراي عادية وسيليكون، أطقم كاملة. الأسعار والتخفيضات وحجز المواعيد عبر واتساب.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,13 +53,14 @@
   }
   .brand-txt{min-width:0}
   .brand-txt strong{
-    display:block;font-size:14.5px;font-weight:600;color:var(--ink);
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    display:block;font-size:10.5px;font-weight:600;color:var(--ink);
+    line-height:1.35;letter-spacing:.1px;
   }
   .brand-txt span{
-    display:block;font-size:9px;color:var(--muted);letter-spacing:.9px;text-transform:uppercase;
+    display:block;font-size:9.5px;color:var(--muted);letter-spacing:.3px;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
   }
+  @media(min-width:900px){.brand-txt strong{font-size:11.5px}}
   nav.main{display:none;gap:24px;font-size:13px;color:var(--body)}
   nav.main a{padding:6px 0;border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
   nav.main a:hover{color:var(--ink);border-bottom-color:var(--accent)}
@@ -141,6 +142,21 @@
   .callout b{color:var(--ink);font-weight:600}
   .note{font-size:12px;color:var(--muted);margin-top:16px;font-weight:300;line-height:1.9}
 
+  /* gallery */
+  .gallery{
+    display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;padding-bottom:4px;
+  }
+  .gallery figure{
+    margin:0;flex:0 0 74%;scroll-snap-align:start;background:var(--surface);
+    border:1px solid var(--line);border-radius:2px;overflow:hidden;
+  }
+  .gallery img{width:100%;height:auto;display:block}
+  @media(min-width:760px){
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;overflow:visible;padding-bottom:0}
+    .gallery figure{flex:none}
+  }
+
   .two{display:grid;gap:30px}
   .two .col p{font-size:14px;font-weight:300;line-height:2.1}
   .two .col p + p{margin-top:14px}
@@ -221,12 +237,13 @@
     <div class="brand">
       <div class="mark">أ</div>
       <div class="brand-txt">
-        <strong id="brandName">أولمان ياسين — مرمم أسنان</strong>
-        <span id="brandSub">Prothésiste Dentaire</span>
+        <strong id="brandName">Laboratoire de prothèse dentaire OULMANE YASSINE</strong>
+        <span id="brandSub">مرمم أسنان · بني ملال</span>
       </div>
     </div>
     <nav class="main">
       <a href="#prices">الأسعار</a>
+      <a href="#travaux">أعمالنا</a>
       <a href="#about">عن المرمّم</a>
       <a href="#hours">أوقات العمل</a>
       <a href="#location">الموقع</a>
@@ -279,12 +296,27 @@
     </div>
   </section>
 
+  <section id="travaux">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <span class="num">02</span>
+        <h2>من أعمالنا</h2>
+        <p>نماذج من التركيبات المنجزة.</p>
+      </div>
+      <div class="gallery rv">
+        <figure><img src="images/travail-1.jpg" alt="تركيبة أسنان متحركة جزئية على طاولة العمل" width="900" height="1200" loading="lazy"></figure>
+        <figure><img src="images/travail-2.jpg" alt="طقم أسنان كامل على قاعدة تجريبية" width="900" height="1193" loading="lazy"></figure>
+        <figure><img src="images/travail-3.jpg" alt="طقم أسنان كامل مركّب على قاعدته" width="900" height="1193" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
   <section id="about">
     <div class="wrap">
       <div class="two">
         <div class="col rv">
           <div class="sec-head" style="margin-bottom:20px">
-            <span class="num">02</span>
+            <span class="num">03</span>
             <h2>عن المرمّم</h2>
           </div>
           <p id="aboutBody1">مرمم أسنان ببني ملال، يصنع الأبراي والأطقم على المقاس، ويتابع كل حالة من أخذ المقاس إلى التسليم.</p>
@@ -303,7 +335,7 @@
   <section id="hours">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="num">03</span>
+        <span class="num">04</span>
         <h2>أوقات العمل</h2>
         <p>الحجز المسبق أفضل لضمان موعد في الوقت المناسب.</p>
       </div>
@@ -326,7 +358,7 @@
       <div class="duo">
         <div class="block rv">
           <div class="sec-head" style="margin-bottom:20px">
-            <span class="num">04</span>
+            <span class="num">05</span>
             <h2>الموقع</h2>
           </div>
           <div class="contact-line">
@@ -359,7 +391,7 @@
   <section id="form">
     <div class="wrap">
       <div class="sec-head rv">
-        <span class="num">05</span>
+        <span class="num">06</span>
         <h2>طلب موعد</h2>
         <p>عمّر البيانات، وتُرسل مباشرة إلى واتساب مع كل التفاصيل.</p>
       </div>
@@ -408,7 +440,8 @@
   <div class="wrap">
     <div class="foot">
       <div>
-        <div class="fname" id="footName">أولمان ياسين — مرمم أسنان</div>
+        <div class="fname" id="footName">Laboratoire de prothèse dentaire OULMANE YASSINE</div>
+        <p id="footNameAr" style="margin-bottom:2px">مختبر تركيبات الأسنان — أولمان ياسين</p>
         <p id="footAddr">طريق المطار، رقم 8 — ولاد يعيش، بني ملال</p>
         <p style="margin-top:4px"><a id="footPhone" href="tel:+212623106750" dir="ltr">06 23 10 67 50</a></p>
       </div>
@@ -436,6 +469,8 @@
    ========================================================= */
 const PRO = {
   name: "أولمان ياسين",
+  officialName: "Laboratoire de prothèse dentaire OULMANE YASSINE",
+  arabicName: "مختبر تركيبات الأسنان — أولمان ياسين",
   fullName: "أولمان ياسين — مرمم أسنان",
   role: "مرمم أسنان",
   roleFr: "Prothésiste dentaire",
@@ -491,9 +526,9 @@ function openWa(url){
 }
 
 function fillStatic(){
-  document.title = PRO.fullName + " — بني ملال";
-  $("brandName").textContent = PRO.fullName;
-  $("brandSub").textContent = PRO.roleFr;
+  document.title = PRO.officialName + " — بني ملال";
+  $("brandName").textContent = PRO.officialName;
+  $("brandSub").textContent = PRO.role + " · بني ملال";
   $("heroName").textContent = PRO.name;
   $("heroLead").textContent = PRO.lead;
   $("phoneText").textContent = PRO.phoneDisplay;
@@ -504,7 +539,8 @@ function fillStatic(){
   $("aboutBody1").textContent = PRO.about[0];
   $("aboutBody2").textContent = PRO.about[1];
   $("priceNote").textContent = PRO.priceNote;
-  $("footName").textContent = PRO.fullName;
+  $("footName").textContent = PRO.officialName;
+  $("footNameAr").textContent = PRO.arabicName;
   $("footAddr").textContent = PRO.address;
   $("creditName").textContent = PRO.name;
   $("year").textContent = new Date().getFullYear();
